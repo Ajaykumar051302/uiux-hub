@@ -24,11 +24,23 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
-      </body>
+      <body>
+  <div className="min-h-screen bg-black text-white">
+    {/* Navbar */}
+    <nav className="flex justify-between items-center px-8 py-5 border-b border-gray-800 backdrop-blur-sm bg-black/60 sticky top-0 z-50">
+  <a href="/" className="text-lg font-semibold tracking-tight">
+    UIUX Hub
+  </a>
+  <div className="space-x-8 text-sm">
+    <a href="/community" className="hover:text-purple-400 transition">
+      Community
+    </a>
+  </div>
+</nav>
+
+    {children}
+  </div>
+</body>
     </html>
   );
 }
